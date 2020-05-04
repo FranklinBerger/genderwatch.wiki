@@ -1,1 +1,1 @@
-Welcome to the genderwatch wiki!
+Voir wiki.pdf dans le dossier Ressources Divers
